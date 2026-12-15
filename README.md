@@ -51,6 +51,3 @@ Mỗi dịch vụ có một durable queue riêng (`q.email`, `q.tuition`, `q.sch
 
    ![Ảnh chụp bằng chứng câu 5](screenshots/cau-5.png)
 
-## Ảnh chụp màn hình
-
-Ảnh được tạo từ đầu ra console thu được khi chạy các tình huống với RabbitMQ thật. Có thể chạy lại toàn bộ năm tình huống bằng `python work/demo.py` sau khi khởi động Docker Compose; script lưu transcript trong `work/logs/`.
